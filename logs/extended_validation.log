@@ -1,0 +1,43 @@
+Repeat 1 District fold 1 AUC 0.8639259620249145
+Repeat 1 District fold 2 AUC 0.8855851657608649
+Repeat 1 District fold 3 AUC 0.8778598212363083
+Repeat 1 District fold 4 AUC 0.8664903508774338
+Repeat 1 Random household fold 1 AUC 0.8789094297062603
+Repeat 1 Random household fold 2 AUC 0.8787774526669294
+Repeat 1 Random household fold 3 AUC 0.8791993635588234
+Repeat 1 Random household fold 4 AUC 0.8799070150363889
+Repeat 1 policy summaries HGB
+Repeat 1 policy summaries Residence
+Repeat 1 policy summaries Region
+Repeat 1 policy summaries Region × residence
+Repeat 1 policy summaries Constant
+Completed paired district bootstrap for 1 repeat(s)
+Repeat 2 District fold 1 AUC 0.8606296700195826
+Repeat 2 District fold 2 AUC 0.892724852989095
+Repeat 2 District fold 3 AUC 0.8698877290915163
+Repeat 2 District fold 4 AUC 0.8700478842310981
+Repeat 2 Random household fold 1 AUC 0.8788200900524492
+Repeat 2 Random household fold 2 AUC 0.8797571244875919
+Repeat 2 Random household fold 3 AUC 0.8791900580282529
+Repeat 2 Random household fold 4 AUC 0.8795399211319057
+Repeat 2 policy summaries HGB
+Repeat 2 policy summaries Residence
+Repeat 2 policy summaries Region
+Repeat 2 policy summaries Region × residence
+Repeat 2 policy summaries Constant
+Completed paired district bootstrap for 2 repeat(s)
+Repeat 3 District fold 1 AUC 0.866014790127208
+Repeat 3 District fold 2 AUC 0.889020043000331
+Repeat 3 District fold 3 AUC 0.8696834215540925
+Repeat 3 District fold 4 AUC 0.8731019704611087
+Repeat 3 Random household fold 1 AUC 0.8792055214571655
+Repeat 3 Random household fold 2 AUC 0.8789416961590089
+Repeat 3 Random household fold 3 AUC 0.8802231180857236
+Repeat 3 Random household fold 4 AUC 0.8791832801753552
+Repeat 3 policy summaries HGB
+Repeat 3 policy summaries Residence
+Repeat 3 policy summaries Region
+Repeat 3 policy summaries Region × residence
+Repeat 3 policy summaries Constant
+Completed paired district bootstrap for 3 repeat(s)
+All 12 archived district HGB AUCs verified, 12 random folds fit, all new comparisons complete.

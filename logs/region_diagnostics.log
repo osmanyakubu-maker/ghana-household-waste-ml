@@ -1,0 +1,42 @@
+District diagnostics: HGB reduces repeat-mean absolute error in 184 of 261 districts
+                                       mae  mean_signed_error
+region        model                                          
+Ahafo         HGB                 0.058535           0.011523
+              Region × residence  0.063675          -0.010738
+Ashanti       HGB                 0.103445           0.015064
+              Region × residence  0.158381           0.043134
+Bono          HGB                 0.050343          -0.005052
+              Region × residence  0.078342           0.015043
+Bono East     HGB                 0.041359           0.002692
+              Region × residence  0.057914           0.004446
+Central       HGB                 0.067361           0.019956
+              Region × residence  0.082163           0.010426
+Eastern       HGB                 0.071108          -0.002837
+              Region × residence  0.087676           0.011787
+Greater Accra HGB                 0.132316          -0.019092
+              Region × residence  0.179917          -0.015955
+North East    HGB                 0.043963           0.024877
+              Region × residence  0.027421          -0.002244
+Northern      HGB                 0.023835          -0.003787
+              Region × residence  0.041398           0.017910
+Oti           HGB                 0.037480          -0.012409
+              Region × residence  0.044478           0.002669
+Savannah      HGB                 0.032612           0.017836
+              Region × residence  0.024640           0.001374
+Upper East    HGB                 0.025820           0.019042
+              Region × residence  0.032129           0.006485
+Upper West    HGB                 0.027323          -0.011511
+              Region × residence  0.046802           0.006430
+Volta         HGB                 0.050586           0.000487
+              Region × residence  0.065794          -0.001943
+Western       HGB                 0.056914           0.002628
+              Region × residence  0.081427           0.015923
+Western North HGB                 0.045773          -0.002487
+              Region × residence  0.057274          -0.001611
+                          contrast   metric     point     lower     upper  regions_better  n_regions  bootstrap_draws
+        Intercept only − Unadapted      ece -0.034635 -0.070509 -0.011425              12         16             5000
+Logistic recalibration − Unadapted      ece -0.043499 -0.084981 -0.016253              12         16             5000
+        Intercept only − Unadapted    brier -0.008717 -0.022390 -0.000820               9         16             5000
+Logistic recalibration − Unadapted    brier -0.009730 -0.024076 -0.001196              10         16             5000
+        Intercept only − Unadapted log_loss -0.018431 -0.047897 -0.001480              11         16             5000
+Logistic recalibration − Unadapted log_loss -0.021651 -0.053343 -0.002894              12         16             5000

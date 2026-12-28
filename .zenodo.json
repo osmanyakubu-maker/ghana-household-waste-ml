@@ -1,0 +1,24 @@
+{
+  "title": "Ghana Household Waste ML Reproducibility Package v1.2.0",
+  "version": "1.2.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Yakubu, Osman",
+      "orcid": "0000-0001-5753-0537",
+      "affiliation": "Garden City University College"
+    }
+  ],
+  "description": "Reproducibility code, aggregate results and publication figures for spatially robust machine learning of collection-based household waste disposal in Ghana using the 2021 population and housing census. Version 1.2.0 adds matched geographic benchmarks, district error diagnostics, survey-weighted Hohoe\u2013Guan boundary reconciliation, spatial residual maps and autocorrelation diagnostics, and cluster-bootstrap sensitivity analysis. Raw household microdata and the original boundary archive are not included. See README.md and DATA_SOURCES.md for data access, attribution and reproduction instructions.",
+  "keywords": [
+    "Ghana",
+    "household waste",
+    "machine learning",
+    "spatial validation",
+    "census",
+    "reproducibility"
+  ],
+  "language": "eng"
+}

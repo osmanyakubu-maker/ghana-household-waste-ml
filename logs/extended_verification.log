@@ -1,0 +1,16 @@
+PASS HGB mean district-fold AUC: 0.873748
+PASS Geographic mean district-fold AUC: 0.828194
+PASS Random household HGB fold AUC: 0.879305
+PASS HGB district MAE: 0.067211
+PASS Geographic district MAE: 0.091664
+PASS Paired HGB minus geographic district MAE: -0.024453
+PASS Paired district MAE lower limit: -0.029327
+PASS Paired district MAE upper limit: -0.018915
+PASS National HGB precision: 0.988186
+PASS National geographic precision: 0.972848
+PASS Equal-share HGB precision: 0.914971
+PASS Equal-share urban recall: 0.177848
+PASS National HGB urban recall: 0.000000
+PASS Regional ECE unadapted: 0.057153
+PASS Regional ECE logistic: 0.013653
+PASS 12 exact archived fold AUCs; three repeats; 261 districts; 16 regions; 500 paired district resamples; 5000 regional resamples; aggregate tables finite.

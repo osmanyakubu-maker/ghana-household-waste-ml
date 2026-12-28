@@ -1,0 +1,14 @@
+{
+  "source_filename": "gha_admin_boundaries.shp.zip",
+  "source_sha256": "bd4e8d85702a67b3d6adfffec6d3367acac489af5900aa2ad091549f941927f4",
+  "census_districts": 261,
+  "boundary_units": 260,
+  "combined_code": "GHA.016.009",
+  "crs": "EPSG:32630",
+  "geometry_repairs": [],
+  "overlaps_over_1_sq_m": [],
+  "rook_edges": 701,
+  "queen_edges": 707,
+  "gdal_version": "GDAL 3.10.3, released 2025/04/01",
+  "geos_version": "3.13.1"
+}

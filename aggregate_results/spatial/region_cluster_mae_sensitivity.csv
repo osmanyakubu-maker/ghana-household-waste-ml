@@ -1,0 +1,3 @@
+metric,reduction_pp,percentile_low_pp,percentile_high_pp,bootstrap_draws,regions,seed
+Equal-district MAE reduction,2.4453245415696316,1.2306310703843313,3.571844829915153,5000,16,20261228
+Household-weighted district MAE reduction,2.9565474031285137,1.693013300845709,3.949267678495972,5000,16,20261228

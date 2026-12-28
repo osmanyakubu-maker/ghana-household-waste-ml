@@ -1,0 +1,262 @@
+census_district,census_region,adm2_pcode,boundary_name,boundary_region,boundary_srcid,capital_layer_names,capital_layer_localities,area_sqkm,match_basis
+Ablekuma Central Municipal,Greater Accra,GHA.004.028,Ablekuma Central Municipal,Greater Accra,GH0701,,,14.148189944434021,normalized district and region name
+Ablekuma North Municipal,Greater Accra,GHA.004.026,Ablekuma North Municipal,Greater Accra,GH0702,,,29.59366122423857,normalized district and region name
+Ablekuma West Municipal,Greater Accra,GHA.004.027,Ablekuma West Municipal,Greater Accra,GH0703,,,13.409944323887366,normalized district and region name
+Abuakwa North Municipal,Eastern,GHA.003.032,Abuakwa North,Eastern,GH0601,,,158.83986526967405,normalized district and region name
+Abuakwa South Municipal,Eastern,GHA.003.033,Abuakwa South,Eastern,GH0602,Abuakwa South,Kibbi,349.67793830678244,normalized district and region name; source-ID / capital-layer name corroboration
+Abura Asebu Kwamankese,Central,GHA.002.001,Abura,Central,GH0501,Abura-Asebu-Kwamankese,Abura Dunkwa,376.1053081433056,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Accra Metropolitan Area (AMA),Greater Accra,GHA.004.029,Accra Metropolis,Greater Accra,GH0704,Accra Metropolis,Accra,5.802773328305674,normalized district and region name; source-ID / capital-layer name corroboration
+Achiase,Eastern,GHA.003.023,Achiase,Eastern,GH0603,,,414.86329236588756,normalized district and region name
+Ada East,Greater Accra,GHA.004.001,Ada East,Greater Accra,GH0705,Ada East,Ada Foah,289.7026765207036,normalized district and region name; source-ID / capital-layer name corroboration
+Ada West,Greater Accra,GHA.004.002,Ada West,Greater Accra,GH0706,,,324.1503603059558,normalized district and region name
+Adaklu,Volta,GHA.016.001,Adaklu,Volta,GH1401,Adaklu,Adaklu Waya,800.6355306549843,normalized district and region name; source-ID / capital-layer name corroboration
+Adansi Asokwa,Ashanti,GHA.001.022,Adansi Asokwa,Ashanti,GH0202,,,595.6922469666097,normalized district and region name
+Adansi North,Ashanti,GHA.001.035,Adansi North,Ashanti,GH0203,Adansi North,Fomana,258.2998451925496,normalized district and region name; source-ID / capital-layer name corroboration
+Adansi South,Ashanti,GHA.001.023,Adansi South,Ashanti,GH0204,Adansi South,New Edubiase,760.3773760741915,normalized district and region name; source-ID / capital-layer name corroboration
+Adentan Municipal,Greater Accra,GHA.004.003,Adenta,Greater Accra,GH0707,Adenta Municipal,Adentan,77.95767159961888,documented alias / name reconciliation
+Afadzato South,Volta,GHA.016.002,Afadzato South,Volta,GH1402,Afadzato South,Golokwali,553.5818270195931,normalized district and region name; source-ID / capital-layer name corroboration
+Afigya Kwabre North,Ashanti,GHA.001.033,Afigya Kwabre North,Ashanti,GH0205,,,186.47615161324492,normalized district and region name
+Afigya Kwabre South,Ashanti,GHA.001.024,Afigya Kwabre South,Ashanti,GH0206,,,223.0370283661329,normalized district and region name
+Agona East,Central,GHA.002.002,Agona East,Central,GH0502,Agona East,Nsaba,327.4601618123983,normalized district and region name; source-ID / capital-layer name corroboration
+Agona West Municipal,Central,GHA.002.003,Agona West,Central,GH0503,Agona West Municipal,Agona Swedru,356.33319481120355,normalized district and region name; source-ID / capital-layer name corroboration
+Agortime-Ziope,Volta,GHA.016.003,Agotime Ziope,Volta,GH1403,Agotime Ziope,Kpetoe,311.36830913122634,documented alias / name reconciliation
+Ahafo Ano North Municipal,Ashanti,GHA.001.002,Ahafo Ano North,Ashanti,GH0207,Ahafo Ano North,Tepa,593.6863502896523,normalized district and region name; source-ID / capital-layer name corroboration
+Ahafo Ano South East,Ashanti,GHA.001.025,Ahafo Ano South East,Ashanti,GH0208,Ahafo Ano South East,Mankrangso,686.2971511094281,normalized district and region name; source-ID / capital-layer name corroboration
+Ahafo Ano South West,Ashanti,GHA.001.031,Ahafo Ano South West,Ashanti,GH0209,,,504.6782117413968,normalized district and region name
+Ahanta West Municipal,Western,GHA.007.001,Ahanta West,Western,GH1501,Ahanta West Municipal,Agona; Sekondi,558.6692747435641,normalized district and region name; source-ID / capital-layer name corroboration
+Ajumako Enyan Essiam,Central,GHA.002.004,Ajumako-Enyan-Esiam,Central,GH0504,Ajumako-Enyan-Essiam,Ajumako,521.4227945992785,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Akatsi North,Volta,GHA.016.004,Akatsi North,Volta,GH1404,Akatsi North,Dakpa,307.5591114219342,normalized district and region name; source-ID / capital-layer name corroboration
+Akatsi South Municipal,Volta,GHA.016.005,Akatsi South,Volta,GH1405,Akatsi South,Akachi,535.7346073656453,normalized district and region name; source-ID / capital-layer name corroboration
+Akrofuom,Ashanti,GHA.001.037,Adansi Akrofuom,Ashanti,GH0201,,,568.3449330868506,documented alias / name reconciliation
+Akwapim North Municipal,Eastern,GHA.003.020,Akwapem North,Eastern,GH0604,Akwapem North,Akropong,306.8168583073412,documented alias / name reconciliation
+Akwapim South Municipal,Eastern,GHA.003.001,Akwapem South,Eastern,GH0605,,,224.1985882407835,documented alias / name reconciliation
+Akyemansa,Eastern,GHA.003.002,Akyem Mansa,Eastern,GH0606,Akyem Mansa,Ofoase,612.1032783929952,documented alias / name reconciliation
+Amansie Central,Ashanti,GHA.001.003,Amansie Central,Ashanti,GH0210,Amansie Central,Jakobo,849.8540398084078,normalized district and region name; source-ID / capital-layer name corroboration
+Amansie South,Ashanti,GHA.001.036,Amansie South,Ashanti,GH0211,,,593.2418320222287,normalized district and region name
+Amansie West,Ashanti,GHA.001.026,Amansie West,Ashanti,GH0212,Amansie West,Manso Nkwanta,637.993208781589,normalized district and region name; source-ID / capital-layer name corroboration
+Anloga,Volta,GHA.016.018,Anloga,Volta,GH1406,,,237.641596844869,normalized district and region name
+Aowin Municipal,Western North,GHA.008.001,Aowin,Western North,GH1601,Aowin,Enchi; Jema,2612.574477041478,normalized district and region name; source-ID / capital-layer name corroboration
+Asante Akim Central Municipal,Ashanti,GHA.001.004,Asante Akim Central Municipal,Ashanti,GH0213,Asante Akim Central Municipal,Konongo,300.3815938871682,normalized district and region name; source-ID / capital-layer name corroboration
+Asante Akim North Municipal,Ashanti,GHA.001.005,Asante Akim North,Ashanti,GH0214,,,1126.2430857648556,normalized district and region name
+Asante Akim South Municipal,Ashanti,GHA.001.006,Asante Akim South,Ashanti,GH0215,Asante Akim South,Juaso,1153.8063394011374,normalized district and region name; source-ID / capital-layer name corroboration
+Asene Manso Akroso,Eastern,GHA.003.022,Asene Akroso Manso,Eastern,GH0607,,,419.02001796077707,documented alias / name reconciliation
+Ashaiman Municipal,Greater Accra,GHA.004.004,Ashaiman,Greater Accra,GH0708,,,18.54953246150121,normalized district and region name
+Asikuma Odoben Brakwa,Central,GHA.002.005,Asikuma,Central,GH0505,Asikuma-Odoben-Brakwa,Asikuma; Kuntanase,772.8405869930351,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Asokore Mampong Municipal,Ashanti,GHA.001.007,Asokore Mampong Municipal,Ashanti,GH0216,,,23.924366031986747,normalized district and region name
+Asokwa Municipal,Ashanti,GHA.001.039,Asokwa Municipal,Ashanti,GH0217,,,26.76002606321726,normalized district and region name
+Assin Fosu Municipal,Central,GHA.002.021,Assin Fosu,Central,GH0506,Assin Fosu,Asin,278.92741683124916,normalized district and region name; source-ID / capital-layer name corroboration
+Assin North,Central,GHA.002.019,Assin North,Central,GH0507,,,726.1403029606439,normalized district and region name
+Assin South,Central,GHA.002.006,Assin South,Central,GH0508,Assin South,Asin Manso; Ejisu,1101.4143634599823,normalized district and region name; source-ID / capital-layer name corroboration
+Asunafo North Municipal,Ahafo,GHA.009.001,Asunafo North,Ahafo,GH0101,Asunafo North Municipal,Gawso,1411.4464447466441,normalized district and region name; source-ID / capital-layer name corroboration
+Asunafo South,Ahafo,GHA.009.002,Asunafo South,Ahafo,GH0102,Asunafo South,Kukuom,923.4208496090426,normalized district and region name; source-ID / capital-layer name corroboration
+Asuogyaman,Eastern,GHA.003.003,Asuogyaman,Eastern,GH0608,Asuogyaman,Atempoku,765.9752378888325,normalized district and region name; source-ID / capital-layer name corroboration
+Asutifi North,Ahafo,GHA.009.003,Asutifi North,Ahafo,GH0103,Asutifi North,Kenyasi,936.118919617003,normalized district and region name; source-ID / capital-layer name corroboration
+Asutifi South,Ahafo,GHA.009.004,Asutifi South,Ahafo,GH0104,,,597.1888961378119,normalized district and region name
+Atebubu Amantin Municipal,Bono East,GHA.011.001,Atebubu Amantin,Bono East,GH0401,Atebubu Amantin,Atebubu,2625.5610161675627,normalized district and region name; source-ID / capital-layer name corroboration
+Atiwa East,Eastern,GHA.003.026,Atiwa East,Eastern,GH0609,,,579.9931833258644,normalized district and region name
+Atiwa West,Eastern,GHA.003.021,Atiwa West,Eastern,GH0610,Atiwa West,Kwabeng,585.8402280051301,normalized district and region name; source-ID / capital-layer name corroboration
+Atwima Kwanwoma,Ashanti,GHA.001.008,Atwima Kwanwoma,Ashanti,GH0218,Atwima Kwanwoma,Kokoben,251.5957203379869,normalized district and region name; source-ID / capital-layer name corroboration
+Atwima Mponua,Ashanti,GHA.001.009,Atwima Mponua,Ashanti,GH0219,Atwima Mponua,Nyinahan,1883.379903473846,normalized district and region name; source-ID / capital-layer name corroboration
+Atwima Nwabiagya North,Ashanti,GHA.001.032,Atwima Nwabiagya North,Ashanti,GH0220,,,212.8695420467324,normalized district and region name
+Atwima Nwabiagya South Municipal,Ashanti,GHA.001.027,Atwima Nwabiagya South,Ashanti,GH0221,Atwima Nwabiagya South,Nkawie,366.48945059955736,normalized district and region name; source-ID / capital-layer name corroboration
+Awutu Senya,Central,GHA.002.008,Awutu Senya West,Central,GH0509,,,244.57828844594053,documented alias / name reconciliation
+Awutu Senya East Municipal,Central,GHA.002.007,Awutu Senya East Municipal,Central,GH0510,,,108.32727611722073,normalized district and region name
+Ayawaso Central Municipal,Greater Accra,GHA.004.025,Ayawaso Central Municipal,Greater Accra,GH0709,,,1.517163048904837,normalized district and region name
+Ayawaso East Municipal,Greater Accra,GHA.004.023,Ayawaso East Municipal,Greater Accra,GH0710,,,6.239139369575634,normalized district and region name
+Ayawaso North Municipal,Greater Accra,GHA.004.024,Ayawaso North Municipal,Greater Accra,GH0711,,,4.891626232330796,normalized district and region name
+Ayawaso West Municipal,Greater Accra,GHA.004.022,Ayawaso West,Greater Accra,GH0712,,,32.66860326214453,normalized district and region name
+Ayensuano,Eastern,GHA.003.004,Ayensuano,Eastern,GH0611,,,499.2024211992298,normalized district and region name
+Banda,Bono,GHA.010.001,Banda,Bono,GH0301,,,2314.4218919133523,normalized district and region name
+Bawku Municipal,Upper East,GHA.005.001,Bawku Municipal,Upper East,GH1201,Bawku Municipal,Bawku,242.95450839030786,normalized district and region name; source-ID / capital-layer name corroboration
+Bawku West,Upper East,GHA.005.002,Bawku West,Upper East,GH1202,Bawku West,Zebila,1072.0233500671038,normalized district and region name; source-ID / capital-layer name corroboration
+Bekwai Municipal,Ashanti,GHA.001.010,Bekwai Municipal,Ashanti,GH0222,Bekwai Municipal,Bekwai,535.4553622095207,normalized district and region name; source-ID / capital-layer name corroboration
+Berekum East Municipal,Bono,GHA.010.011,Berekum East Municipal,Bono,GH0302,Berekum East Municipal,Berekum,461.6944375143272,normalized district and region name; source-ID / capital-layer name corroboration
+Berekum West,Bono,GHA.010.012,Berekum West,Bono,GH0303,,,401.29800281476366,normalized district and region name
+Bia East,Western North,GHA.008.002,Bia East,Western North,GH1602,Bia East,Adowkrom,783.8635841259795,normalized district and region name; source-ID / capital-layer name corroboration
+Bia West,Western North,GHA.008.003,Bia West,Western North,GH1603,Bia West,Esem,1257.4468986758955,normalized district and region name; source-ID / capital-layer name corroboration
+Biakoye,Oti,GHA.015.001,Biakoye,Oti,GH1001,Biakoye,Gjasekang; Nkonya Ahenkro,1105.87362403858,normalized district and region name; source-ID / capital-layer name corroboration
+Bibiani Anhwiaso Bekwai Municipal,Western North,GHA.008.007,Sefwi Bibiani-Anhwiaso Bekwai,Western North,GH1604,Bibiani-Anhwiaso-Bekwai Municipal,Bibiani,833.7311951166699,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Binduri,Upper East,GHA.005.003,Binduri,Upper East,GH1203,,,392.11926587181495,normalized district and region name
+Birim Central Municipal,Eastern,GHA.003.030,Birim Central Municipal,Eastern,GH0612,Birim Central Municipal,Akim Oda,106.40814552772744,normalized district and region name; source-ID / capital-layer name corroboration
+Birim North,Eastern,GHA.003.005,Birim North,Eastern,GH0613,Birim North,Aberem,566.7599803547905,normalized district and region name; source-ID / capital-layer name corroboration
+Birim South,Eastern,GHA.003.031,Birim South,Eastern,GH0614,Birim South,Akim Swedru,311.4870783048098,normalized district and region name; source-ID / capital-layer name corroboration
+Bodi,Western North,GHA.008.004,Bodi,Western North,GH1605,Bodi,Bodi,662.0645229773211,normalized district and region name; source-ID / capital-layer name corroboration
+Bole,Savannah,GHA.013.001,Bole,Savannah,GH1101,Bole,Bole,6154.348180886703,normalized district and region name; source-ID / capital-layer name corroboration
+Bolgatanga East,Upper East,GHA.005.015,Bolga East,Upper East,GH1204,,,71.92766808769822,documented alias / name reconciliation
+Bolgatanga Municipal,Upper East,GHA.005.012,Bolgatanga Municipal,Upper East,GH1205,Bolgatanga Municipal,Bolagatanga,325.35146559881764,normalized district and region name; source-ID / capital-layer name corroboration
+Bongo,Upper East,GHA.005.004,Bongo,Upper East,GH1206,Bongo,Bongo,413.57883199082073,normalized district and region name; source-ID / capital-layer name corroboration
+Bosome Freho,Ashanti,GHA.001.011,Bosome Freho,Ashanti,GH0223,Bosome Freho,Asiwa,569.0409808065535,normalized district and region name; source-ID / capital-layer name corroboration
+Bosomtwi,Ashanti,GHA.001.012,Bosomtwe,Ashanti,GH0224,,,422.63942298546937,documented alias / name reconciliation
+Builsa North Municipal,Upper East,GHA.005.005,Builsa North,Upper East,GH1207,Builsa North,Sandema Central,816.8230981681767,normalized district and region name; source-ID / capital-layer name corroboration
+Builsa South,Upper East,GHA.005.006,Builsa South,Upper East,GH1208,,,1241.953901964277,normalized district and region name
+Bunkpurugu Nakpanduri,North East,GHA.012.006,Bunkpurugu Nakpanduri,Northern East,GH0901,Bunkpurugu Nakpanduri,Bunkpurk,767.1368779141015,normalized district and region name; source-ID / capital-layer name corroboration
+Cape Coast Metropolitan Area (CCMA),Central,GHA.002.009,Cape Coast Metro,Central,GH0511,Cape Coast Metropolitan,Cape Coast,121.86979260760003,normalized district and region name; source-ID / capital-layer name corroboration
+Central Gonja,Savannah,GHA.013.002,Gonja Central,Savannah,GH1102,Central Gonja,Buipe,7558.1833420977755,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Central Tongu,Volta,GHA.016.006,Central Tongu,Volta,GH1407,Central Tongu,Adidome,682.0155696088729,normalized district and region name; source-ID / capital-layer name corroboration
+Chereponi,North East,GHA.012.001,Chereponi,Northern East,GH0902,Chereponi,Chereponi,1375.6633125401015,normalized district and region name; source-ID / capital-layer name corroboration
+Daffiama Bussie Issa,Upper West,GHA.006.001,Daffiama Bussie,Upper West,GH1301,Daffiama Bussie Issa,Issa,1456.108793981079,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Denkyembuor,Eastern,GHA.003.006,Denkyembour,Eastern,GH0615,,,436.4619988884141,documented alias / name reconciliation
+Dormaa Central Municipal,Bono,GHA.010.003,Dormaa Municipal,Bono,GH0305,Dormaa Municipal,Dormaa Ahenkro,1213.1740107287883,documented alias / name reconciliation
+Dormaa East,Bono,GHA.010.002,Dormaa East,Bono,GH0304,,,569.8892897573852,normalized district and region name
+Dormaa West,Bono,GHA.010.004,Dormaa West,Bono,GH0306,,,381.04150782185235,normalized district and region name
+East Gonja Municipal,Savannah,GHA.013.007,East Gonja Municipal,Savannah,GH1103,,,2254.35371422196,normalized district and region name
+East Mamprusi Municipal,North East,GHA.012.003,Mamprusi East,Northern East,GH0903,East Mamprusi,Gogonga; Nalerigu,1707.3874576510248,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Effia Kwesimintsim Municipal,Western,GHA.007.014,Effia Kwesimintsim Municipal,Western,GH1502,,,104.98634043894286,normalized district and region name
+Effutu Municipal,Central,GHA.002.010,Effutu,Central,GH0512,,,80.02231572987603,normalized district and region name
+Ejisu Municipal,Ashanti,GHA.001.028,Ejisu Municipal,Ashanti,GH0225,,,411.6932985014937,normalized district and region name
+Ejura Sekyedumase Municipal,Ashanti,GHA.001.013,Ejura Sekye Dumase,Ashanti,GH0226,Ejura-Sekyedumase,Ejura,1340.7155431641181,normalized district and region name; source-ID / capital-layer name corroboration
+Ekumfi,Central,GHA.002.011,Ekumfi,Central,GH0513,,,279.1342956352437,normalized district and region name
+Ellembelle,Western,GHA.007.002,Ellembelle,Western,GH1503,,,1005.4772414309012,normalized district and region name
+Fanteakwa North,Eastern,GHA.003.024,Fanteakwa North,Eastern,GH0616,Fanteakwa North,Begoro,836.8979650145986,normalized district and region name; source-ID / capital-layer name corroboration
+Fanteakwa South,Eastern,GHA.003.027,Fanteakwa South,Eastern,GH0617,,,262.2632274723874,normalized district and region name
+Ga Central Municipal,Greater Accra,GHA.004.005,Ga Central Municipal,Greater Accra,GH0713,,,48.9907708274622,normalized district and region name
+Ga East Municipal,Greater Accra,GHA.004.006,Ga East,Greater Accra,GH0714,Ga East,Abokobi; Ashonman,85.68705307603905,normalized district and region name; source-ID / capital-layer name corroboration
+Ga North Municipal,Greater Accra,GHA.004.018,Ga North Municipal,Greater Accra,GH0715,Ga North Municipal,Amasaman,124.75899995254265,normalized district and region name; source-ID / capital-layer name corroboration
+Ga South Municipal,Greater Accra,GHA.004.013,Ga South Municipal,Greater Accra,GH0716,,,178.24209970572537,normalized district and region name
+Ga West Municipal,Greater Accra,GHA.004.014,Ga West Municipal,Greater Accra,GH0717,,,174.92644998291922,normalized district and region name
+Garu,Upper East,GHA.005.013,Garu,Upper East,GH1209,Garu,Garu,675.9659500844491,normalized district and region name; source-ID / capital-layer name corroboration
+Gomoa Central,Central,GHA.002.022,Gomoa Central,Central,GH0514,Gomoa Central,Apam,122.89875753970445,normalized district and region name; source-ID / capital-layer name corroboration
+Gomoa East,Central,GHA.002.012,Gomoa East,Central,GH0515,Gomoa East,Afranse; Awutu,539.0686769898334,normalized district and region name; source-ID / capital-layer name corroboration
+Gomoa West,Central,GHA.002.020,Gomoa West,Central,GH0516,Gomoa West,Nkoranza,337.1777514308272,normalized district and region name; source-ID / capital-layer name corroboration
+Guan,Oti,GHA.016.009,Hohoe Municipal,Volta,GH1410,Hohoe Municipal,Hohoe,680.5638977627718,documented former Hohoe area; merge only for mapping and spatial diagnostics
+Gushegu Municipal,Northern,GHA.014.001,Gushiegu,Northern,GH0801,Gushegu,Guschiegu,2674.831567902619,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Ho Municipal,Volta,GHA.016.007,Ho Municipal,Volta,GH1408,Ho Municipal,Hoe,573.8644584501777,normalized district and region name; source-ID / capital-layer name corroboration
+Ho West,Volta,GHA.016.008,Ho West,Volta,GH1409,Ho West,Dzolokpuita,1003.4370171302928,normalized district and region name; source-ID / capital-layer name corroboration
+Hohoe Municipal,Volta,GHA.016.009,Hohoe Municipal,Volta,GH1410,Hohoe Municipal,Hohoe,680.5638977627718,normalized district and region name; source-ID / capital-layer name corroboration; combined with Guan only for spatial diagnostics
+Jaman North,Bono,GHA.010.005,Jaman North,Bono,103274,,,859.0466652186116,normalized district and region name
+Jaman South,Bono,GHA.010.006,Jaman South,Bono,GH0308,Jaman South Municipal,New Drobo,747.5105155317199,normalized district and region name; source-ID / capital-layer name corroboration
+Jasikan Municipal,Oti,GHA.015.002,Jasikan,Oti,GH1002,,,556.4454531097663,normalized district and region name
+Jirapa Municipal,Upper West,GHA.006.002,Jirapa,Upper West,GH1302,Jirapa,Jirapa,1188.3358038837505,normalized district and region name; source-ID / capital-layer name corroboration
+Jomoro Municipal,Western,GHA.007.003,Jomoro,Western,GH1504,Jomoro,Half Assini,1472.3352593080297,normalized district and region name; source-ID / capital-layer name corroboration
+Juaben Municipal,Ashanti,GHA.001.034,Juaben Municipal,Ashanti,GH0227,,,171.01714105054342,normalized district and region name
+Juaboso,Western North,GHA.008.005,Juabeso,Western North,GH1606,Juaboso,Jabeso,1369.2779889723186,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Kadjebi,Oti,GHA.015.003,Kadjebi,Oti,GH1003,Kadjebi,Kadjebi,694.6287220982352,normalized district and region name; source-ID / capital-layer name corroboration
+Karaga,Northern,GHA.014.002,Karaga,Northern,GH0802,Karaga,Karaga,3120.553416267943,normalized district and region name; source-ID / capital-layer name corroboration
+Kasena Nankana Municipal,Upper East,GHA.005.007,Kasena Nankana East,Upper East,GH1210,Kasena Nankana East,Navrongo,766.9991160988105,documented alias / name reconciliation
+Kasena Nankana West,Upper East,GHA.005.008,Kasena Nankana West,Upper East,GH1211,Kasena Nankana West,Paga,871.8099331056399,normalized district and region name; source-ID / capital-layer name corroboration
+Keta Municipal,Volta,GHA.016.017,Keta Municipal,Volta,GH1411,Keta Municipal,Keta,519.9241693630408,normalized district and region name; source-ID / capital-layer name corroboration
+Ketu North Municipal,Volta,GHA.016.010,Ketu North,Volta,GH1412,Ketu North,Dzodze,424.0885560532543,normalized district and region name; source-ID / capital-layer name corroboration
+Ketu South Municipal,Volta,GHA.016.011,Ketu South,Volta,GH1413,Ketu South,Dano,280.26424711054636,normalized district and region name; source-ID / capital-layer name corroboration
+Kintampo North Municipal,Bono East,GHA.011.002,Kintampo North,Bono East,GH0402,Kintampo North Municipal,Kintampo,4889.716819091099,normalized district and region name; source-ID / capital-layer name corroboration
+Kintampo South,Bono East,GHA.011.003,Kintampo South,Bono East,GH0403,,,1513.7909772959508,normalized district and region name
+Komenda Edina Eguafo Abirem Municipal,Central,GHA.002.013,Komenda Edna Eguafo,Central,GH0517,Komenda-Edina-Eguafo-Abirem Municipal,Edina,453.287713534528,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Korle Klottey Municipal,Greater Accra,GHA.004.012,Korle Klottey Municipal,Greater Accra,GH0718,,,10.138407659554513,normalized district and region name
+Kpandai,Northern,GHA.014.003,Kpandai,Northern,GH0803,Kpandai,Kpandae,1133.0987261059965,normalized district and region name; source-ID / capital-layer name corroboration
+Kpando Municipal,Volta,GHA.016.012,Kpando Municipal,Volta,GH1414,Kpando Municipal,Kpandu,314.06966208986114,normalized district and region name; source-ID / capital-layer name corroboration
+Kpone Katamanso Municipal,Greater Accra,GHA.004.007,Kpone Katamanso,Greater Accra,GH0719,,,240.68841726566578,normalized district and region name
+Krachi East Municipal,Oti,GHA.015.004,Krachi East,Oti,GH1004,Krachi East Municipal,Dambai,2759.506292406037,normalized district and region name; source-ID / capital-layer name corroboration
+Krachi Nchumuru,Oti,GHA.015.005,Krachi Nchumuru,Oti,GH1005,Krachi Nchumuru,Chiadiri,1195.182328153473,normalized district and region name; source-ID / capital-layer name corroboration
+Krachi West Municipal,Oti,GHA.015.006,Krachi West,Oti,GH1006,Krachi West,Kete Krachi,928.5413961878687,normalized district and region name; source-ID / capital-layer name corroboration
+Krowor Municipal,Greater Accra,GHA.004.020,Krowor Municipal,Greater Accra,GH0720,Krowor Municipal,Nungoa,18.169249700708455,normalized district and region name; source-ID / capital-layer name corroboration
+Kumasi Metropolitan Area (KMA),Ashanti,GHA.001.041,Kumasi Metropolitan,Ashanti,GH0228,Kumasi Metropolitan,Kumasi,21.57367409775259,normalized district and region name; source-ID / capital-layer name corroboration
+Kumbungu,Northern,GHA.014.004,Kumbumgu,Northern,GH0804,,,1541.8152487683583,documented alias / name reconciliation
+Kwabre East,Ashanti,GHA.001.014,Kwabre,Ashanti,GH0229,Kwabre East,Mampongtin,123.00795340136726,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Kwadaso Municipal,Ashanti,GHA.001.038,Kwadaso Municipal,Ashanti,GH0230,,,64.10864034099896,normalized district and region name
+Kwaebibirem Municipal,Eastern,GHA.003.007,Kwaebibirem,Eastern,GH0618,Kwaebibirem,Kade,803.8687340609556,normalized district and region name; source-ID / capital-layer name corroboration
+Kwahu Afram Plains North,Eastern,GHA.003.008,Kwahu Afram Plains North,Eastern,GH0619,Kwahu Afram Plains North,Odonkawkrom,2341.6914534067096,normalized district and region name; source-ID / capital-layer name corroboration
+Kwahu Afram Plains South,Eastern,GHA.003.009,Kwahu Afram Plains South,Eastern,GH0620,,,3096.0790403733026,normalized district and region name
+Kwahu East,Eastern,GHA.003.010,Kwahu East,Eastern,GH0621,Kwahu East,Abetife,623.6119081018458,normalized district and region name; source-ID / capital-layer name corroboration
+Kwahu South Municipal,Eastern,GHA.003.011,Kwahu South,Eastern,GH0622,Kwahu South,Mpraeso,796.1056438997288,normalized district and region name; source-ID / capital-layer name corroboration
+Kwahu West Municipal,Eastern,GHA.003.012,Kwahu West,Eastern,GH0623,Kwahu West,Nkawkaw,401.09171245647684,normalized district and region name; source-ID / capital-layer name corroboration
+La Dade-Kotopon Municipal,Greater Accra,GHA.004.008,La Dade Kotopon,Greater Accra,GH0721,,,36.87045001473097,normalized district and region name
+La Nkwantanang Madina Municipal,Greater Accra,GHA.004.009,La Nkwantanang Madina,Greater Accra,GH0722,,,70.90498471230079,normalized district and region name
+Lambussie Karni,Upper West,GHA.006.003,Lambussie Karni,Upper West,GH1303,Lambussie-Karni,Lambusie,781.2134812408924,normalized district and region name; source-ID / capital-layer name corroboration
+Lawra Municipal,Upper West,GHA.006.004,Lawra,Upper West,GH1304,Lawra,Lawra,529.3947709486564,normalized district and region name; source-ID / capital-layer name corroboration
+Ledzokuku Municipal,Greater Accra,GHA.004.015,Ledzokuku Municipal,Greater Accra,GH0723,,,30.086265608189144,normalized district and region name
+Lower Manya Krobo Municipal,Eastern,GHA.003.013,Lower Manya,Eastern,GH0624,Lower Manya,Odumase,304.40658099722214,documented alias / name reconciliation
+Mampong Municipal,Ashanti,GHA.001.015,Mampong Municipal,Ashanti,GH0231,Mampong Municipal,Mampong,670.4800738811066,normalized district and region name; source-ID / capital-layer name corroboration
+Mamprugu Moagduri,North East,GHA.012.002,Mamprugu Moagduri,Northern East,GH0904,,,2122.261046208496,normalized district and region name
+Mfantsiman Municipal,Central,GHA.002.014,Mfantsiman,Central,GH0518,Mfantseman Municipal,Saltpond,303.5626112355221,normalized district and region name
+Mion,Northern,GHA.014.005,Mion,Northern,GH0805,,,2714.935480000939,normalized district and region name
+Mpohor,Western,GHA.007.004,Mpohor,Western,GH1505,Mpohor,Mpohor,524.676928257115,normalized district and region name; source-ID / capital-layer name corroboration
+Nabdam,Upper East,GHA.005.009,Nabdam,Upper East,GH1212,,,245.05201285988434,normalized district and region name
+Nadowli Kaleo,Upper West,GHA.006.005,Nadowli-Kaleo,Upper West,GH1305,Nadowli-Kaleo,Nadawli,1132.4356573304653,normalized district and region name; source-ID / capital-layer name corroboration
+Nandom,Upper West,GHA.006.006,Nandom,Upper West,GH1306,Nandom,Nandom,407.342610925941,normalized district and region name; source-ID / capital-layer name corroboration
+Nanton,Northern,GHA.014.016,Nanton,Northern,GH0806,,,476.682152180275,normalized district and region name
+Nanumba North Municipal,Northern,GHA.014.006,Nanumba North,Northern,GH0807,,,2261.400043787026,normalized district and region name
+Nanumba South,Northern,GHA.014.007,Nanumba South,Northern,GH0808,Nanumba South,Bimbila; Wulenchi,1790.1587104165264,normalized district and region name; source-ID / capital-layer name corroboration
+New Juaben North Municipal,Eastern,GHA.003.025,New Juaben North Municipal,Eastern,GH0625,,,105.47539980673115,normalized district and region name
+New Juaben South Municipal,Eastern,GHA.003.029,New Juaben South Municipal,Eastern,GH0626,New Juaben South Municipal,Koforidua,54.279602527368915,normalized district and region name; source-ID / capital-layer name corroboration
+Ningo-Prampram,Greater Accra,GHA.004.010,Ningo Prampram,Greater Accra,GH0724,,,623.3916467893256,normalized district and region name
+Nkoranza North,Bono East,GHA.011.004,Nkoranza North,Bono East,GH0404,Nkoranza North,Busunya,1387.1372653565659,normalized district and region name; source-ID / capital-layer name corroboration
+Nkoranza South Municipal,Bono East,GHA.011.005,Nkoranza South,Bono East,GH0405,,,922.984101980213,normalized district and region name
+Nkwanta North (Kpassa),Oti,GHA.015.007,Nkwanta North,Oti,GH1007,,,1094.1822132041198,normalized district and region name
+Nkwanta South Municipal,Oti,GHA.015.008,Nkwanta South,Oti,GH1008,Nkwanta South Municipal,Nkwanta,2698.070982683844,normalized district and region name; source-ID / capital-layer name corroboration
+North Dayi,Volta,GHA.016.013,North Dayi,Volta,GH1415,North Dayi,Anfoega Akukome,462.7858108634427,normalized district and region name; source-ID / capital-layer name corroboration
+North East Gonja,Savannah,GHA.013.006,North East Gonja,Savannah,GH1104,North East Gonja,Salaga,6089.232909300434,normalized district and region name; source-ID / capital-layer name corroboration
+North Gonja,Savannah,GHA.013.003,North Gonja,Savannah,GH1105,,,4847.407649641163,normalized district and region name
+North Tongu,Volta,GHA.016.014,North Tongu,Volta,GH1416,North Tongu,Batorwugodzi,1131.483601814326,normalized district and region name; source-ID / capital-layer name corroboration
+Nsawam Adoagyiri Municipal,Eastern,GHA.003.014,Nsawam Adoagyiri,Eastern,GH0627,Nsawam Adoagyiri,Nsawam,175.03590742363022,normalized district and region name; source-ID / capital-layer name corroboration
+Nzema East Municipal,Western,GHA.007.005,Nzema East,Western,GH1506,Nzema East,Axim,1084.9162792810428,normalized district and region name; source-ID / capital-layer name corroboration
+Obuasi East,Ashanti,GHA.001.043,Obuasi East,Ashanti,GH0232,,,75.00959305137074,normalized district and region name
+Obuasi Municipal,Ashanti,GHA.001.030,Obuasi Municipal,Ashanti,GH0233,,,145.74178930555308,normalized district and region name
+Offinso Municipal,Ashanti,GHA.001.016,Offinso Municipal,Ashanti,GH0234,Offinso Municipal,Obuasi; Ofinso,585.8497967410594,normalized district and region name; source-ID / capital-layer name corroboration
+Offinso North,Ashanti,GHA.001.017,Offinso North,Ashanti,GH0235,Offinso North,Akomada,946.1482137288854,normalized district and region name; source-ID / capital-layer name corroboration
+Oforikrom Municipal,Ashanti,GHA.001.040,Oforikrom Municipal,Ashanti,GH0236,,,45.31678550227716,normalized district and region name
+Okaikoi North Municipal,Greater Accra,GHA.004.021,Okaikwei North Municipal,Greater Accra,GH0725,,,22.444052801887683,documented alias / name reconciliation
+Okere,Eastern,GHA.003.028,Okere,Eastern,GH0628,,,306.4945661308554,normalized district and region name
+Old Tafo Municipal,Ashanti,GHA.001.029,Old Tafo Municipal,Ashanti,GH0237,,,29.13066915387093,normalized district and region name
+Prestea/Huni Valley Municipal,Western,GHA.007.006,Prestea,Western,GH1507,Prestea/Huni Valley,Bogoso,1809.549400827894,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Pru East,Bono East,GHA.011.010,Pru East,Bono East,GH0406,Pru East,Yeji,1652.68453387902,normalized district and region name; source-ID / capital-layer name corroboration
+Pru West,Bono East,GHA.011.011,Pru West,Bono East,GH0407,,,1569.5343698110053,normalized district and region name
+Pusiga,Upper East,GHA.005.010,Pusiga,Upper East,GH1213,,,257.03636422824275,normalized district and region name
+Saboba,Northern,GHA.014.008,Saboba,Northern,GH0809,Saboba,Saboba,1768.1996620056445,normalized district and region name; source-ID / capital-layer name corroboration
+Sagnarigu Municipal,Northern,GHA.014.009,Sagnerigu,Northern,GH0810,,,200.51611133438146,documented alias / name reconciliation
+Savelugu Municipal,Northern,GHA.014.015,Savelugu,Northern,GH0811,Savelugu,Savelugu,1546.910945152727,normalized district and region name; source-ID / capital-layer name corroboration
+Sawla Tuna Kalba,Savannah,GHA.013.004,Sawla,Savannah,GH1106,Sawla-Tuna-Kalba,Sawla,4226.502407948459,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Sefwi Akontombra,Western North,GHA.008.006,Sefwi Akontombra,Western North,GH1607,Sefwi Akontombra,Akwantambra,1119.5794354130026,normalized district and region name; source-ID / capital-layer name corroboration
+Sefwi Wiawso Municipal,Western North,GHA.008.008,Sefwi-Wiawso,Western North,GH1608,Sefwi-Wiawso,Wiawoso,1011.3394845098229,normalized district and region name; source-ID / capital-layer name corroboration
+Sekondi Takoradi Metropolitan Area (STMA),Western,GHA.007.013,Sekondi Takoradi Metropolis,Western,GH1508,,,87.06568859096754,normalized district and region name
+Sekyere Afram Plains,Ashanti,GHA.001.019,Sekyere Afram Plains North,Ashanti,GH0238,,,3526.69474962943,documented alias / name reconciliation; northern polygon area agrees with GSS 2010 district report
+Sekyere Central,Ashanti,GHA.001.020,Sekyere Central,Ashanti,GH0239,Sekyere Central,Nsuta,1631.8389408910502,normalized district and region name; source-ID / capital-layer name corroboration
+Sekyere East,Ashanti,GHA.001.021,Sekyere East,Ashanti,GH0240,Sekyere East,Efiduasi,239.2324514145915,normalized district and region name; source-ID / capital-layer name corroboration
+Sekyere Kumawu,Ashanti,GHA.001.018,Sekyere Afram Plains,Ashanti,GH0241,Sekyere Kumawu,Kumawu,576.8519340444344,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Sekyere South,Ashanti,GHA.001.001,Afigya Sekyere,Ashanti,GH0242,Sekyere South,Agona; Agona Ashanti,416.9583055164787,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Sene East,Bono East,GHA.011.006,Sene East,Bono East,GH0408,,,4393.625201239889,normalized district and region name
+Sene West,Bono East,GHA.011.007,Sene West,Bono East,GH0409,Sene West,Kwame Danso,3263.517905249121,normalized district and region name; source-ID / capital-layer name corroboration
+Shai-Osudoku,Greater Accra,GHA.004.011,Shai Osu Doku,Greater Accra,GH0726,Shai Osudoku,Dodowa,968.4642151897652,normalized district and region name; source-ID / capital-layer name corroboration
+Shama,Western,GHA.007.007,Shama,Western,GH1509,Shama,Shama,192.40913779961497,normalized district and region name; source-ID / capital-layer name corroboration
+Sissala East Municipal,Upper West,GHA.006.008,Sissala East,Upper West,GH1307,Sissala East,Tumu,4936.610706980075,normalized district and region name; source-ID / capital-layer name corroboration
+Sissala West,Upper West,GHA.006.007,Sissala  West,Upper West,GH1308,Sissala West,Gollu,1849.3636942158137,normalized district and region name; source-ID / capital-layer name corroboration
+South Dayi,Volta,GHA.016.015,South Dayi,Volta,GH1417,,,358.2672328439413,normalized district and region name
+South Tongu,Volta,GHA.016.016,South Tongu,Volta,GH1418,South Tongu,Sogakofe,643.3577942881285,normalized district and region name; source-ID / capital-layer name corroboration
+Suaman,Western North,GHA.008.009,Suaman,Western North,GH1609,,,399.4422544531398,normalized district and region name
+Suame Municipal,Ashanti,GHA.001.042,Suame Municipal,Ashanti,GH0243,,,27.46928932004039,normalized district and region name
+Suhum Municipal,Eastern,GHA.003.015,Suhum Municipal,Eastern,GH0629,Suhum Municipal,Suhum,359.12464886124826,normalized district and region name; source-ID / capital-layer name corroboration
+Sunyani Municipal,Bono,GHA.010.007,Sunyani Municipal,Bono,GH0309,Sunyani Municipal,Sunyani,506.67687525858526,normalized district and region name; source-ID / capital-layer name corroboration
+Sunyani West Municipal,Bono,GHA.010.008,Sunyani West,Bono,GH0310,,,1059.264596339343,normalized district and region name
+Tain,Bono,GHA.010.009,Tain,Bono,GH0311,Tain,Nsawkaw,1829.699482409538,normalized district and region name; source-ID / capital-layer name corroboration
+Talensi,Upper East,GHA.005.011,Talensi,Upper East,GH1214,Talensi,Tongo Bari,838.7693137257728,normalized district and region name; source-ID / capital-layer name corroboration
+Tamale Metropolitan Area (TMA),Northern,GHA.014.010,Tamale North Sub Metro,Northern,GH0812,Tamale Metropolitan,Tamale,647.2026726144953,documented alias / name reconciliation; source-ID / capital-layer name corroboration
+Tano North Municipal,Ahafo,GHA.009.005,Tano North,Ahafo,GH0105,Tano North Municipal,Duayaw Nkwanta,837.4821955791492,normalized district and region name; source-ID / capital-layer name corroboration
+Tano South Municipal,Ahafo,GHA.009.006,Tano South,Ahafo,GH0106,Tano South Municipal,Bechem,489.11791836083023,normalized district and region name; source-ID / capital-layer name corroboration
+Tarkwa-Nsuaem Municipal,Western,GHA.007.008,Tarkwa Nsuaem,Western,GH1510,Tarkwa Nsuaem,Tarkwa,905.4007600608388,normalized district and region name; source-ID / capital-layer name corroboration
+Tatale Sanguli,Northern,GHA.014.011,Tatale,Northern,GH0813,,,1060.0782460052292,documented alias / name reconciliation
+Techiman Municipal,Bono East,GHA.011.008,Techiman Municipal,Bono East,GH0410,Techiman Municipal,Takyiman,649.2080481017608,normalized district and region name; source-ID / capital-layer name corroboration
+Techiman North,Bono East,GHA.011.009,Techiman North,Bono East,GH0411,,,389.49113442719596,normalized district and region name
+Tema Metropolitan Area (TMA),Greater Accra,GHA.004.016,Tema Metropolitan,Greater Accra,GH0727,,,44.447704086204375,normalized district and region name
+Tema West Municipal,Greater Accra,GHA.004.019,Tema West Municipal,Greater Accra,GH0728,,,45.27655510909493,normalized district and region name
+Tempane,Upper East,GHA.005.014,Tempane,Upper East,GH1215,,,387.5894219005963,normalized district and region name
+Tolon,Northern,GHA.014.012,Tolon,Northern,GH0814,Tolon,Tolon,1354.301738265717,normalized district and region name; source-ID / capital-layer name corroboration
+Twifo Ati Morkwa,Central,GHA.002.015,Twifo Ati-Morkwa,Central,GH0519,Twifo Atti-Morkwa,Twifu Praso,955.7646624428431,normalized district and region name
+Twifo Heman Lower Denkyira,Central,GHA.002.016,Twifo Lower Denkyira,Central,GH0520,,,575.7534731716745,documented alias / name reconciliation
+Upper Denkyira East Municipal,Central,GHA.002.017,Upper Denkyira East,Central,GH0521,Upper Denkyira East Municipal,Dunkwa,502.0899210025779,normalized district and region name; source-ID / capital-layer name corroboration
+Upper Denkyira West,Central,GHA.002.018,Upper Denkyira West,Central,GH0522,Upper Denkyira West,Deaso,579.2957850166666,normalized district and region name; source-ID / capital-layer name corroboration
+Upper Manya Krobo,Eastern,GHA.003.016,Upper Manya,Eastern,GH0630,Upper Manya,Asesewa,859.3398914443029,documented alias / name reconciliation
+Upper West Akim,Eastern,GHA.003.017,Upper West Akim,Eastern,GH0631,,,342.4483764761769,normalized district and region name
+Wa East,Upper West,GHA.006.009,Wa East,Upper West,GH1309,Wa East,Funsi,4297.78413316328,normalized district and region name; source-ID / capital-layer name corroboration
+Wa Municipal,Upper West,GHA.006.010,Wa Municipal,Upper West,GH1310,Wa Municipal,Wa,579.7705808924521,normalized district and region name; source-ID / capital-layer name corroboration
+Wa West,Upper West,GHA.006.011,Wa West,Upper West,GH1311,Wa West,Wechiau,1488.515831909059,normalized district and region name; source-ID / capital-layer name corroboration
+Wassa Amenfi Central,Western,GHA.007.009,Wassa Amenfi Central,Western,GH1511,,,1845.8861382404934,normalized district and region name
+Wassa Amenfi East Municipal,Western,GHA.007.010,Wassa Amenfi East,Western,GH1512,Wassa Amenfi East,Akropong,1558.2001914252317,normalized district and region name; source-ID / capital-layer name corroboration
+Wassa Amenfi West Municipal,Western,GHA.007.011,Wassa Amenfi West,Western,GH1513,Wassa Amenfi West,Asankrangwa; Suhuma,1448.3157351849911,normalized district and region name; source-ID / capital-layer name corroboration
+Wassa East,Western,GHA.007.012,Wassa East,Western,GH1514,Wassa East,Daboase,1652.588724677767,normalized district and region name; source-ID / capital-layer name corroboration
+Weija Gbawe Municipal,Greater Accra,GHA.004.017,Weija Gbawe Municipal,Greater Accra,GH0729,Weija Gbawe Municipal,Weija,163.05146002509088,normalized district and region name; source-ID / capital-layer name corroboration
+Wenchi Municipal,Bono,GHA.010.010,Wenchi,Bono,GH0312,Wenchi Municipal,Wenchi,1145.1805190495345,normalized district and region name; source-ID / capital-layer name corroboration
+West Akim Municipal,Eastern,GHA.003.018,West Akim,Eastern,GH0632,West Akim,Asamankese,475.2478737078804,normalized district and region name; source-ID / capital-layer name corroboration
+West Gonja,Savannah,GHA.013.005,West Gonja,Savannah,GH1107,West Gonja,Damongo,4717.151157145896,normalized district and region name; source-ID / capital-layer name corroboration
+West Mamprusi Municipal,North East,GHA.012.004,West Mamprusi,Northern East,GH0905,West Mamprusi Municipal,Walewale,2611.675816126633,normalized district and region name; source-ID / capital-layer name corroboration
+Yendi Municipal,Northern,GHA.014.013,Yendi Municipal,Northern,GH0815,Yendi Municipal,Jendi,1446.608964392415,normalized district and region name; source-ID / capital-layer name corroboration
+Yilo Krobo Municipal,Eastern,GHA.003.019,Yilo Krobo,Eastern,GH0633,Yilo Krobo,Somanya,483.5484905329401,normalized district and region name; source-ID / capital-layer name corroboration
+Yunyoo Nasuan,North East,GHA.012.005,Yunyoo-Nasuan,Northern East,GH0906,,,488.0787972393983,normalized district and region name
+Zabzugu,Northern,GHA.014.014,Zabzugu,Northern,GH0816,Zabzugu,Sansugu,1100.080876939329,normalized district and region name; source-ID / capital-layer name corroboration

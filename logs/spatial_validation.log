@@ -1,0 +1,19 @@
+neighbours           area_set   n  edges  islands  min_degree  max_degree  mean_degree              model    repeat  moran_I  expected_I  p_permutation_two_sided  permutations     seed
+      rook   All mapped areas 260    701        0           2          11     5.392308                HGB Mean of 3 0.308506   -0.003861                   0.0001          9999 20261228
+      rook   All mapped areas 260    701        0           2          11     5.392308 Region × residence Mean of 3 0.367659   -0.003861                   0.0001          9999 20261228
+     queen   All mapped areas 260    707        0           2          11     5.438462                HGB Mean of 3 0.308387   -0.003861                   0.0001          9999 20261228
+     queen   All mapped areas 260    707        0           2          11     5.438462 Region × residence Mean of 3 0.365517   -0.003861                   0.0001          9999 20261228
+      rook Exclude Hohoe–Guan 259    697        0           2          11     5.382239                HGB Mean of 3 0.308854   -0.003876                   0.0001          9999 20261228
+      rook Exclude Hohoe–Guan 259    697        0           2          11     5.382239 Region × residence Mean of 3 0.367214   -0.003876                   0.0001          9999 20261228
+     queen Exclude Hohoe–Guan 259    703        0           2          11     5.428571                HGB Mean of 3 0.308744   -0.003876                   0.0001          9999 20261228
+     queen Exclude Hohoe–Guan 259    703        0           2          11     5.428571 Region × residence Mean of 3 0.365072   -0.003876                   0.0001          9999 20261228
+Moran per-repeat ranges (primary)                          min       max
+model                                 
+HGB                 0.304616  0.310102
+Region × residence  0.362957  0.369938
+Hohoe–Guan  adm2_pcode              model      weight  observed  predicted  signed_error  census_districts
+GHA.016.009                HGB 44590.13676  0.302342   0.230349     -0.071993                 2
+GHA.016.009 Region × residence 44590.13676  0.302342   0.197784     -0.104558                 2
+                                   metric  reduction_pp  percentile_low_pp  percentile_high_pp  bootstrap_draws  regions     seed
+             Equal-district MAE reduction      2.445325           1.230631            3.571845             5000       16 20261228
+Household-weighted district MAE reduction      2.956547           1.693013            3.949268             5000       16 20261228

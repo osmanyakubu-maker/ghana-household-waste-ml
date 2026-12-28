@@ -1,0 +1,3 @@
+PASS primary Moran I HGB 0.3085057711567985
+PASS primary Moran I Region × residence 0.3676594497622879
+PASS 261-to-260 crosswalk; all 1560 weighted model/repeat mapped values; 701 rook and 707 queen links; independent Moran computation for all 32 tests; region-cluster intervals; boundary checksum and geometry QA.

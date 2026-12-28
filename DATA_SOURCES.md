@@ -1,0 +1,7 @@
+# External data, attribution and reuse
+
+* Ghana Statistical Service (GSS), 2021 Population and Housing Census, 10% public-use household microdata; National Data Archive, catalogue 110: https://microdata.statsghana.gov.gh/index.php/catalog/110. Obtain independently under the applicable access and citation terms. The original records and household-level predictions are not redistributed.
+* Ghana administrative boundaries, Common Operational Dataset – Administrative Boundaries (GSS / OCHA / Humanitarian Data Exchange): https://data.humdata.org/dataset/cod-ab-gha. A 260-area source archive supplied by the author is identified by SHA-256 in README.md. Source geometry and intermediate projected polygons are not redistributed. The archived map, crosswalk and topology statistics are derived outputs; source attribution and applicable source terms must be respected. The exact source archive's redistribution licence has not been independently established here; consult the original provider before redistributing that archive.
+* Hohoe Municipal Assembly, 2024 composite budget, p. 4: https://www.mofep.gov.gh/sites/default/files/composite-budget/2024/VR/Hohoe.pdf. Used alongside the boundary identifiers to document historical Hohoe–Guan reconciliation.
+
+The MIT licence covers the original software in this repository; it does not replace the access or licensing conditions of third-party inputs. The published package contains aggregate research outputs and reproducibility code.
